@@ -4,7 +4,7 @@
 
 **Mathematics & Computing · MIT Manipal · Class of 2027**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6E57F7&center=true&vCenter=true&width=620&lines=Data+%7C+Systems+%7C+Machine+Learning;I+build+things+that+hold+up+in+production;Open+to+internships+%E2%80%94+let's+talk)](https://github.com/Afkar085)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6E57F7&center=true&vCenter=true&width=620&lines=Data+%7C+Systems+%7C+Machine+Learning;I+build+things+that+hold+up+in+production;Open+to+internships,+let's+talk)](https://github.com/Afkar085)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-afkar-kolkar-a59343288/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afkarkolkar@gmail.com)
@@ -17,7 +17,7 @@
 ## About
 
 Mathematics & Computing student at MIT Manipal, working on the part of the stack where
-the maths meets a running system — data pipelines, backend services, and ML-driven tools.
+the maths meets a running system: data pipelines, backend services, and ML-driven tools.
 Coursework in Machine Learning, Time Series Analysis, AI & Pattern Recognition, Advanced
 Numerical Methods and Discrete Mathematics.
 
@@ -33,7 +33,7 @@ Handling those is most of the work, so that is what I build and test for.
 
 ---
 
-## MediVault — AI family medical records
+## MediVault: AI family medical records
 
 <div align="center">
 
@@ -42,7 +42,7 @@ Handling those is most of the work, so that is what I build and test for.
 </div>
 
 Photograph any prescription, printed or handwritten. A vision model reads the page, a
-language model structures it, and the record is filed under the visit it belongs to —
+language model structures it, and the record is filed under the visit it belongs to:
 doctor, hospital, diagnosis, and every medicine with its dose and schedule. Records group
 into doctor visits automatically, each family member keeps a separate timeline, and you
 can search it or ask it questions in plain words.
@@ -51,10 +51,10 @@ A page it cannot read says so and keeps your original, rather than sitting on *P
 forever. Semantic search uses pgvector where available and degrades to keyword ranking
 where it is not, so nothing disappears on a small host.
 
-`React 19` · `FastAPI` · `PostgreSQL / Supabase` · `Groq vision + LLM` · `pgvector` · 261 backend tests
+`React 19` · `FastAPI` · `PostgreSQL / Supabase` · `Groq vision + LLM` · `pgvector` · 526 backend and 241 frontend tests
 
 **[Repository](https://github.com/Afkar085/MediVault)** ·
-**[Live demo](https://medi-vault-silk-five.vercel.app/)** ·
+**[Live demo](https://mymedivault.vercel.app/?demo)** ·
 **[Narrated walkthrough](https://github.com/Afkar085/MediVault/blob/main/docs/walkthrough.mp4)**
 
 ---
@@ -73,7 +73,7 @@ where it is not, so nothing disappears on a small host.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192?style=flat-square&logo=postgresql&logoColor=white)
 
 A complaint goes from *"what happened?"* to *"here is the verified outcome"*: authenticate,
-investigate the order, retrieve the policy, propose a resolution — then **a human approves
+investigate the order, retrieve the policy, propose a resolution. Then **a human approves
 any refund** before a rupee moves.
 
 The one idea: a model proposes, the application decides and executes. The LLM never
@@ -97,7 +97,7 @@ still only pays once.
 
 Production-style ELT pipeline for daily market data. Ingests OHLCV, validates every
 record, merges idempotently into PostgreSQL, transforms through dbt into analytics marts,
-and serves a Streamlit dashboard — with Dagster enforcing execution order.
+and serves a Streamlit dashboard, with Dagster enforcing execution order.
 
 Built around the problems that actually make data engineering hard rather than the ones
 that look hard: vendors restate recent days, runs get repeated or interrupted, and a
@@ -111,30 +111,31 @@ Great Expectations gate stops bad data before it reaches analytics.
 <tr>
 <td width="50%" valign="top">
 
-### Smart Shelf — grocery expiry management
+### Smart Shelf: grocery expiry management
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
 
 Normalized schema with PL/pgSQL triggers that classify every item as Fresh, Expiring Soon
-or Expired as its date moves — the database does the work, not a cron job. Java/JDBC
-backend for real-time transactions, with a live web dashboard.
+or Expired as its date moves. The database does the work, not a cron job. A Python
+script (psycopg2) runs the queries, functions and triggers, with a separate web dashboard
+for the interface.
 
 [→ Repository](https://github.com/Afkar085/Smart-Shelf)
 
 </td>
 <td width="50%" valign="top">
 
-### Robot Path Planning — IDA*
+### Robot Path Planning: IDA*
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![ROS](https://img.shields.io/badge/ROS%202-%230A0FF9?style=flat-square&logo=ros&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=flat-square&logo=OpenCV&logoColor=white)
 
 IDA* over a 100×100 grid: optimal paths at a fraction of A*'s memory, because it keeps a
-threshold instead of an open set. Integrated into ROS 2 Nav2, tested on TurtleBot3 and
-Unitree Go2, visualised in RViz2.
+threshold instead of an open set. Integrated into ROS 2 Nav2, set up for TurtleBot3,
+visualised in RViz2. Forked from [W-OK-E/IDAstar](https://github.com/W-OK-E/IDAstar).
 
 [→ Repository](https://github.com/Afkar085/IDAstar)
 
@@ -161,7 +162,7 @@ satisfaction across 20 users.
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-Imports photos and videos into a `Year / Month` library, fully offline — no cloud, no
+Imports photos and videos into a `Year / Month` library, fully offline, no cloud, no
 network calls. Reads the real capture date from EXIF and QuickTime metadata, and skips
 exact duplicates by SHA-256 content match. It never overwrites and never renames.
 
@@ -175,7 +176,7 @@ exact duplicates by SHA-256 content match. It never overwrites and never renames
 
 ## Tech
 
-**Languages** Python · C++ · C · Java · SQL · R · JavaScript
+**Languages** Python · C++ · C · Java · SQL · R
 
 **Data & ML** NumPy · pandas · scikit-learn · Matplotlib · dbt · Dagster · Great Expectations
 
@@ -196,7 +197,7 @@ exact duplicates by SHA-256 content match. It never overwrites and never renames
 
 ## Certifications
 
-**Python for Data Science** — IBM / Coursera, Jan 2025 · **Excel Skills Job Simulation** — JPMorgan Chase & Co. / Forage, Jul 2024
+**Python for Data Science**, IBM / Coursera, Jan 2025 · **Excel Skills Job Simulation**, JPMorgan Chase & Co. / Forage, Jul 2024
 
 ---
 
