@@ -186,15 +186,6 @@ exact duplicates by SHA-256 content match. It never overwrites and never renames
 
 ---
 
-<div align="center">
-
-![Afkar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Afkar085&show_icons=true&hide_border=true&title_color=6E57F7&icon_color=6E57F7&bg_color=0d1117&text_color=c9d1d9&include_all_commits=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Afkar085&layout=compact&hide_border=true&title_color=6E57F7&bg_color=0d1117&text_color=c9d1d9&langs_count=8)
-
-</div>
-
----
-
 ## Certifications
 
 **Python for Data Science**, IBM / Coursera, Jan 2025 · **Excel Skills Job Simulation**, JPMorgan Chase & Co. / Forage, Jul 2024
